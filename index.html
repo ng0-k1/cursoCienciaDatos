@@ -104,6 +104,20 @@
       flex-wrap: wrap;
       gap: 10px;
     }
+    .actividad-multiple { grid-column: 1 / -1; }
+    .talleres {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+      gap: 20px;
+      margin-top: 8px;
+    }
+    .taller {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--borde);
+      padding-top: 16px;
+    }
+    .taller h3 { margin: 0 0 8px; font-size: 1rem; }
     .boton {
       display: inline-block;
       padding: 9px 16px;
@@ -175,6 +189,37 @@
         <div class="acciones">
           <a class="boton principal" href="Actividad%203/Taller_3_SQL_Analitica_Academica.html">Ver informe</a>
           <a class="boton secundario" href="https://github.com/ng0-k1/cursoCienciaDatos/blob/main/Actividad%203/Taller_3_SQL_Analitica_Academica.ipynb">Ver notebook</a>
+        </div>
+      </article>
+      <article class="actividad-multiple">
+        <span class="etiqueta">Actividad IV</span>
+        <h2>MongoDB y aprendizaje automático</h2>
+        <p>Tres talleres sobre consultas y modelos aplicados a datos de comercio electrónico.</p>
+        <div class="talleres">
+          <section class="taller" aria-labelledby="taller-mongodb">
+            <h3 id="taller-mongodb">Taller 1 · Consultas NoSQL</h3>
+            <p>Consultas con filtros y agregaciones en MongoDB.</p>
+            <div class="acciones">
+              <a class="boton principal" href="Actividad%204/taller-consultas-mongodb/taller_consultas.mongodb.html" aria-label="Ver informe de consultas NoSQL">Ver informe</a>
+              <a class="boton secundario" href="https://github.com/ng0-k1/cursoCienciaDatos/blob/main/Actividad%204/taller-consultas-mongodb/taller_consultas.mongodb.js">Ver código</a>
+            </div>
+          </section>
+          <section class="taller" aria-labelledby="taller-supervisado">
+            <h3 id="taller-supervisado">Taller 2 · Aprendizaje supervisado</h3>
+            <p>Preparación de datos y evaluación de modelos predictivos.</p>
+            <div class="acciones">
+              <a class="boton principal" href="Actividad%204/taller-nosql/Taller_nosql.html" aria-label="Ver informe de aprendizaje supervisado">Ver informe</a>
+              <a class="boton secundario" href="https://github.com/ng0-k1/cursoCienciaDatos/blob/main/Actividad%204/taller-nosql/Taller_nosql.ipynb" aria-label="Ver notebook de aprendizaje supervisado">Ver notebook</a>
+            </div>
+          </section>
+          <section class="taller" aria-labelledby="taller-no-supervisado">
+            <h3 id="taller-no-supervisado">Taller 3 · Aprendizaje no supervisado</h3>
+            <p>Segmentación de clientes y reducción de dimensionalidad.</p>
+            <div class="acciones">
+              <a class="boton principal" href="Actividad%204/taller-ml-no-supervisado/Taller_ML_no_supervisado..html" aria-label="Ver informe de aprendizaje no supervisado">Ver informe</a>
+              <a class="boton secundario" href="https://github.com/ng0-k1/cursoCienciaDatos/blob/main/Actividad%204/taller-ml-no-supervisado/Taller_ML_no_supervisado..ipynb" aria-label="Ver notebook de aprendizaje no supervisado">Ver notebook</a>
+            </div>
+          </section>
         </div>
       </article>
     </section>
